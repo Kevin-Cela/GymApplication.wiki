@@ -17,11 +17,11 @@ The document proved to be more abstract than we desired so there was little prog
 
 ## Week 3
 For the third week we split work more evenly, every member was assigned a different job. I worked for the specification document and did some requirements while also revamping previous sections of the file. The work assigned to each member was:
-\nGeri Xhaho -> Activity Diagram
-Alvi Dervishaj -> State Diagram
-Henri Hoxha -> Use Case Scenarios
-Henri Hatija -> Requirements in Documentation
-We finished with most of this work but there is still a lot left to do.
+<br>Geri Xhaho -> Activity Diagram
+<br>Alvi Dervishaj -> State Diagram
+<br>Henri Hoxha -> Use Case Scenarios
+<br>Henri Hatija -> Requirements in Documentation
+<br>We finished with most of this work but there is still a lot left to do.
 
 
 

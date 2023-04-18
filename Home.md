@@ -15,7 +15,13 @@ The projects scale was further defined, instead of doing an app for a single gym
 We discussed about the requirements and the documentation document, we split the work into a 2:4 team where 4 people worked on the base of the erd rs diagram whilst me and Geri worked on the documentation. We made a section each so the work would be split evenly. 
 The document proved to be more abstract than we desired so there was little progress made towards its completion.
 
-
+## Week 3
+For the third week we split work more evenly, every member was assigned a different job. I worked for the specification document and did some requirements while also revamping previous sections of the file. The work assigned to each member was:
+Geri Xhaho -> Activity Diagram
+Alvi Dervishaj -> State Diagram
+Henri Hoxha -> Use Case Scenarios
+Henri Hatija -> Requirements in Documentation
+We finished with most of this work but there is still a lot left to do.
 
 
 

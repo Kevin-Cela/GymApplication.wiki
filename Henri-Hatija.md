@@ -8,3 +8,11 @@ This week we started discussing the system requirements and the project layout. 
 ## Week 3
 
 On the third week we began working on defining the functional requirements, which was the responsibility of Kevin and me. The process of defining the different requirements and writing them down on paper proved to be more difficult then it seemed at first sight, but I managed to tackle the problem by studying the description of the project as well as looking at the example project. That helped me get a clearer idea of what the requirements section is all about and gave me inspiration in properly defining our own requirements.
+
+## Week 4
+
+For this week I mostly gave ideas since I was finished with the functional-requirements.
+
+## Week 5
+
+This past week I handled four of the sequence and four of the communication diagrams based on our functional requirements. I had to map the relationship between classes and how each of them interacted with other classes in order to achieve the designed functionalities. The task was quite tedious, but after carefully analyzing the requirements I was able to tackle the problem and design the diagrams.

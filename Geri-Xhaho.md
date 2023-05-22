@@ -7,5 +7,5 @@ We met to talk about the requirement and documentation. I worked on the document
 In the third week I worked on the activity diagram. Here I worked hand in hand with what Henri Hoxha had created in the Use cases and put the different use cases in activity diagrams. I created 5 activity diagrams and I will need to create something in the realm of 6 more.
 ## Week 4
 In the fourth week the work was done ahead by our group members so not much was done.
-##Week 5 
+## Week 5 
 In this I created the sequence diagrams for the income and expenses which are accessed by the manager. The manager managing the coaches and hiring/firing/altering them. Last but not least I worked on the course creation/alteration/cancellation through the manager.

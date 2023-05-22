@@ -18,11 +18,51 @@ The document proved to be more abstract than we desired so there was little prog
 ## Week 3
 For the third week we split work more evenly, every member was assigned a different job. I worked for the specification document and did some requirements while also revamping previous sections of the file. The work assigned to each member was:
 <br>Geri Xhaho -> Activity Diagram
+<br>Klajdi Kopani -> ER and ERS Diagram
 <br>Alvi Dervishaj -> State Diagram
 <br>Henri Hoxha -> Use Case Scenarios
 <br>Henri Hatija -> Requirements in Documentation
 <br>We finished with most of this work but there is still a lot left to do.
 
+## Week 4
+We fixed some of the errors that we had and added some other diagrams that were missing (including state and activity diagrams) and I worked with the interface requirements again.
 
-
+## Week 5&6 
+This week we worked on the sequence and communication diagrams, I assigned each and every member work based on their previously done tasks.
+Alvi
+Manager
+- Log In 
+- order Equipment
+- ban/unban user 
+Geri
+Manager
+- manage coaches and courses
+- check Income & Expenses
+- check daily customer flow 
+Kevi
+User
+- Log In with Register reference SD
+- Register SD
+- Enroll in Course | has to be confirmed by the coach
+- chat with Coach 
+Hoxha
+User
+- set appointment
+- buy membership
+- buy products from online shop | with loop
+- review course | approved by the manager 
+Hatija
+User
+- create custom plan | has to be approved by the coach
+Coach
+- Register | with form
+- check schedule 
+- report member
+Klajdi
+Coach
+- Log In 
+- create course
+- request new equipment
+- report broken equipment
+This was how the tasks were assigned for this week, I did all my part and also the class diagram, yet however the sequence and the class diagram do not match with one another as I dont completely understand how to connect them.
 

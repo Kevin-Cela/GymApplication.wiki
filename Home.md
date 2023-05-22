@@ -29,36 +29,36 @@ We fixed some of the errors that we had and added some other diagrams that were 
 
 ## Week 5&6 
 This week we worked on the sequence and communication diagrams, I assigned each and every member work based on their previously done tasks.
-Alvi
+<br><br>Alvi
 Manager
 - Log In 
 - order Equipment
 - ban/unban user 
-Geri
+<br><br>Geri
 Manager
 - manage coaches and courses
 - check Income & Expenses
 - check daily customer flow 
-Kevi
+<br><br>Kevi
 User
 - Log In with Register reference SD
 - Register SD
 - Enroll in Course | has to be confirmed by the coach
 - chat with Coach 
-Hoxha
+<br><br>Hoxha
 User
 - set appointment
 - buy membership
 - buy products from online shop | with loop
 - review course | approved by the manager 
-Hatija
+<br><br>Hatija
 User
 - create custom plan | has to be approved by the coach
 Coach
 - Register | with form
 - check schedule 
 - report member
-Klajdi
+<br><br>Klajdi
 Coach
 - Log In 
 - create course

@@ -15,7 +15,6 @@ Fixed some of the errors that we had and added some other diagrams that were mis
 
 ## Week 5&6 
 
-Kevi
 <br>**User**
 - Log In with Register reference SD
 - Register SD

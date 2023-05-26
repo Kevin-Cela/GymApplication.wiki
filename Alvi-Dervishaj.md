@@ -23,7 +23,11 @@ This week my project duties were to plan and write ***State Diagrams***.
 This was a lot of challenging work because it had a lot to think about in terms of system behavior.
 
 Todo: 
-- [ ] Finish state diagrams
-- [ ] Convert state diagrams to photo format ( svg, png, jpeg, webp ... )
-- [ ] Present to team leader
+- [x] Finish state diagrams
+- [x] Convert state diagrams to photo format ( svg, png, jpeg, webp ... )
+- [x] Present to team leader
+
+## Week 5 & 6
+For week 5 and 6 I worked on the Sequence and Communication diagrams. My job was to implement Sequence and Communication diagrams for Manager when he logged in, banned or unbanned a user, and when he wanted to order new equipment.
+A site called Draw.io was very helpful as it presented each element clearly and made it really easy to edit diagrams.
 

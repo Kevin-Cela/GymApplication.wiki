@@ -10,4 +10,6 @@ In the fourth week the work was done ahead by our group members so not much was 
 ## Week 5 && 6
 In this I created the sequence diagrams for the income and expenses which are accessed by the manager. The manager managing the coaches and hiring/firing/altering them. Last but not least I worked on the course creation/alteration/cancellation through the manager.
 ## Week 7
-In this week I created the sequence and communication diagrams. I also had to fix them a couple of times because of not creating them correctly firstly. 
+In this week I created the sequence and communication diagrams. I also had to fix them a couple of times because of not creating them correctly firstly.
+## Week 8
+In this week I created the data flow diagrams. 

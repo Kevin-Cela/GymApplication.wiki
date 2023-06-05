@@ -66,3 +66,10 @@ This week we worked on the sequence and communication diagrams, I assigned each 
 - report broken equipment
 This was how the tasks were assigned for this week, I did all my part and also the class diagram, yet however the sequence and the class diagram do not match with one another as I dont completely understand how to connect them.
 
+## Week 7 
+We fixed some errors that were done with the sequence and communication diagram phase, Revamped the class diagram and worked with the specification document.
+## Week 8
+We finished all of the Specification Document, Chapter 3.
+Added use cases to the document and use case extended.
+Added BPMN diagrams and DFD diagrams to the document.
+Constructed the final version of the Specification Document.

@@ -24,6 +24,8 @@ Fixed some of the errors that we had and added some other diagrams that were mis
 These are the diagrams that i worked on, and I did all of the class diagram.
 
 ## Week 7
-I added all of the methods in the sequence diagram to the class diagram and fixed some mistakes.
+I added all of the methods in the sequence diagram to the class diagram and fixed some mistakes. Reorganized and redid some of the diagrams.
 
+## Week 8
+Finished the entirety of Chapter 3 in Documentation, Redesigned all of my assigned sequence and communication diagrams, And put together the final version of Specification documentation.
 

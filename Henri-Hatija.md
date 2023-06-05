@@ -13,6 +13,10 @@ On the third week we began working on defining the functional requirements, whic
 
 For this week I mostly gave ideas since I was finished with the functional-requirements.
 
-## Week 5
+## Week 5 & Week 6
 
 This past week I handled four of the sequence and four of the communication diagrams based on our functional requirements. I had to map the relationship between classes and how each of them interacted with other classes in order to achieve the designed functionalities. The task was quite tedious, but after carefully analyzing the requirements I was able to tackle the problem and design the diagrams.
+
+
+
+
